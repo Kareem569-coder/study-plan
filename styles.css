@@ -191,6 +191,36 @@ h1 {
   color: var(--ink2);
 }
 
+.row-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.row-link .topic::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 11px;
+  margin-inline-start: 6px;
+  border: 1.3px solid currentColor;
+  border-radius: 1px 3px 1px 1px;
+  vertical-align: -1.5px;
+  opacity: .5;
+  background:
+    linear-gradient(currentColor, currentColor) 2px 4px / 5px 1.2px no-repeat,
+    linear-gradient(currentColor, currentColor) 2px 7px / 5px 1.2px no-repeat;
+}
+
+.row-link:hover .code,
+.row-link:focus-visible .code {
+  color: var(--red);
+}
+
+.row-link:hover .topic::after,
+.row-link:focus-visible .topic::after {
+  opacity: .95;
+}
+
 .watch {
   display: inline-flex;
   align-items: center;
